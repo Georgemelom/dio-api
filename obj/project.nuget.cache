@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "80h0K1tfEuQ=",
+  "success": true,
+  "projectFilePath": "C:\\Temp\\DIO-API\\APITempoDIO\\APITempoDIO\\APITempoDIO.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\georg\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\georg\\.nuget\\packages\\syncfusion.ej2.aspnet.core\\31.1.23\\syncfusion.ej2.aspnet.core.31.1.23.nupkg.sha512",
+    "C:\\Users\\georg\\.nuget\\packages\\syncfusion.licensing\\31.1.23\\syncfusion.licensing.31.1.23.nupkg.sha512"
+  ],
+  "logs": []
+}
