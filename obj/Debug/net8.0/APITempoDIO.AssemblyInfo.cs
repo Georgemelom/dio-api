@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("APITempoDIO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59aba91bfd0cdfda393a3500179084cf794a53b7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10a7f3a58e29d5da8314638b900007d1dbfd85e3")]
 [assembly: System.Reflection.AssemblyProductAttribute("APITempoDIO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("APITempoDIO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
